@@ -1,13 +1,3 @@
-/*
-Pregunta 3
-Transforme la función anónima a una función con nombre
-
-val generadorSaludoAnonimo: String => (String => String) =
-  (fraseBase: String) =>
-    (nombre: String) =>
-      s"$fraseBase, $nombre!”
-*/
-
 def generadorSaludo(fraseBase: String): String => String =
   (nombre: String) => s"$fraseBase, $nombre!"
 
