@@ -28,3 +28,4 @@ val notas = List(5.94, 6.05, 9.22, 9.78, 10.0)
 val notasRedondeadas   = transformar(notas)(redondear)
 val notasBonificadas   = transformar(notas)(bonificar(2.0))
 val notasDisminuidas   = transformar(notas)(disminuirAltas(9.50, 0.5))
+//le pido a la ia que me genere sin currying

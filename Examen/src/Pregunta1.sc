@@ -1,5 +1,5 @@
 /* Pregunta 1
-Transforme el siguiente método Java desarrollado de forma imperativa a una versión funcional utilizando Scala.
+Transforme el siguiente metodo Java desarrollado de forma imperativa a una versión funcional utilizando Scala.
 
 double myMethod(List<Double> datos) {
 
@@ -19,11 +19,11 @@ double myMethod(List<Double> datos) {
 } */
 
 def myMethod(datos: List[Double]): Double = {
-  val promedio: Double = datos.sum / datos.size
   val sumaCuadrados: Double = datos.map { x =>
-    val d = x - promedio
+    val d = x - (datos.sum / datos.size)
     d * d
   }.sum
-  
   return math.sqrt(sumaCuadrados / datos.size)
 }
+
+myMethod(List(1.0, 2.0, 3.0))

@@ -8,7 +8,6 @@ val generadorSaludoAnonimo: String => (String => String) =
       s"$fraseBase, $nombre!”
 */
 
-
 def generadorSaludo(fraseBase: String): String => String =
   (nombre: String) => s"$fraseBase, $nombre!"
 
